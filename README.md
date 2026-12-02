@@ -15,18 +15,20 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 - [Design Project 2: Logic Minimization: Excess-3 to 2-of-5 Code Converter](https://github.com/austinguerrero/ece221-dp2-excess3-to-2of5-logic-minimization): 19 gates on 5 ICs (minimum-IC design) vs. 22 gates on 7 ICs (minimum-gate design)
 - [Lab 3: Excess-3 to 2-of-5 Code Converter in Hardware](https://github.com/austinguerrero/ece221-lab3-excess3-to-2of5-hardware): 23.2 ns worst-case propagation delay
 - [Design Project 3: 4-Bit Ripple Adder/Subtractor](https://github.com/austinguerrero/ece221-dp3-4bit-ripple-adder-subtractor): Six gates per cell; four hierarchical cells form a 4-bit 2's complement adder/subtractor
-- [Lab 4: 4-Bit Adder/Subtractor on the DE2-115 FPGA](https://austinguerrero.dev/Guerrero_ECE221_Lab4_Altera_Adder_Subtractor_DE2-115.pdf): Quartus block diagram, Questa simulation, all six test calculations correct
-- [Design Project 4: Memory Units & Sequential Systems](https://austinguerrero.dev/Guerrero_ECE221_DP4_Memory_Units_Sequential_Systems.pdf): NAND-built D flip-flop vs. 7474 (18 ns vs. 14 ns clock-to-Q); recognizer detects BCD 5
-- [Lab 5: BCD Sequence Recognizer on the FPGA](https://austinguerrero.dev/Guerrero_ECE221_Lab5_Memory_Units_Sequential_Systems.pdf): Moore machine running on the DE2-115 in 10 logic elements
-- [Design Project 5: Shot Clock on the DE2-115](https://austinguerrero.dev/Guerrero_ECE221_DP5_Shot_Clock_Schematic.pdf): 30/24-second shot clock with BCD down-counters, seven-segment decoders and an alarm
+- [Lab 4: 4-Bit Adder/Subtractor on the DE2-115 FPGA](https://github.com/austinguerrero/ece221-lab4-adder-subtractor-de2-115-fpga): Quartus block diagram, Questa simulation, all six test calculations correct
+- [Design Project 4: Memory Units & Sequential Systems](https://github.com/austinguerrero/ece221-dp4-memory-units-sequential-systems): NAND-built D flip-flop vs. 7474 (18 ns vs. 14 ns clock-to-Q); recognizer detects BCD 5
+- [Lab 5: BCD Sequence Recognizer on the FPGA](https://github.com/austinguerrero/ece221-lab5-bcd-sequence-recognizer-fpga): Moore machine running on the DE2-115 in 10 logic elements
+- [Design Project 5: Shot Clock on the DE2-115](https://github.com/austinguerrero/ece221-dp5-shot-clock-de2-115): 30/24-second shot clock with BCD down-counters, seven-segment decoders and an alarm
+- [Lab 6: Shot Clock Implementation on the DE2-115](https://github.com/austinguerrero/ece221-lab6-shot-clock-implementation-de2-115): Working shot clock with 30/24/20 presets, pause, manual set, two displays and a horn; 13 of 13 tests passed
 
 ## ECE 263 Linear Circuit Theory I (Valparaiso, Fall 2026)
 - [Lab 4: Wheatstone Bridge: Measuring Resistance](https://github.com/austinguerrero/ece263-lab4-wheatstone-bridge): Every bridge estimate within 2.8% of the DMM; five of nine within 1%
 - [Lab 5: MATLAB and Systems of Equations](https://github.com/austinguerrero/ece263-lab5-matlab-systems-of-equations): Nodal analysis solved with rref: i5 = 1.352 A
 - [Lab 6: Mesh and Nodal Analysis of a Two-Source DC Network](https://github.com/austinguerrero/ece263-lab6-mesh-nodal-analysis): Hand analysis and CircuitLab agreed within 0.05%
 - [Lab 7: Thevenin Equivalents and Maximum Power Transfer](https://github.com/austinguerrero/ece263-lab7-thevenin-max-power-transfer): 73.60 mW to the matched load vs. 74.67 mW theoretical maximum
-- [Lab 9: Op Amps on the Bench](https://austinguerrero.dev/Guerrero_ECE263_Lab9_Op_Amps_on_the_Bench.pdf): OP27 inverting amplifier measured at -3.37 V/V vs. -3.3 ideal; summing amplifier matched phasor addition
-- [Lab 11: RC and RL Transients in CircuitLab](https://austinguerrero.dev/Guerrero_ECE263_Lab11_RC_RL_Transients.pdf): Cursor-measured time constants within about 1% of theory
+- [Lab 9: Op Amps on the Bench](https://github.com/austinguerrero/ece263-lab9-op-amps-on-the-bench): OP27 inverting amplifier measured at -3.37 V/V vs. -3.3 ideal; summing amplifier matched phasor addition
+- [Lab 10: Measuring Inductance with the Analog Discovery 3](https://github.com/austinguerrero/ece263-lab10-inductance-rl-step-response): RL step response gave 46.1 mH for a 47 mH part; unknown inductor within 4% of an LCR meter
+- [Lab 11: RC and RL Transients in CircuitLab](https://github.com/austinguerrero/ece263-lab11-rc-rl-transients): Cursor-measured time constants within about 1% of theory
 
 ## Other projects
 - [12-Band Audio Equalizer](https://github.com/austinguerrero/12-band-audio-equalizer): ECE 20007, Purdue
