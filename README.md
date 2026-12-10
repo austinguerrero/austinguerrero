@@ -4,10 +4,10 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 🌐 [austinguerrero.dev](https://austinguerrero.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/guerrero-austin) · 📄 [Resume (PDF)](Austin_Guerrero_Resume.pdf) · ✉️ austin.guerrero@valpo.edu
 
 ## Research
-- [Heartbeat Theory for Robotic Cybersecurity](https://github.com/austinguerrero/heartbeat-robotic-cybersecurity): e-puck and Kilobot swarm robots
-- [Volumetric Additive Manufacturing](https://github.com/austinguerrero/volumetric-additive-manufacturing-research): ultrasonic transducers in the VAM system
+- [Heartbeat Theory for Robotic Cybersecurity](https://github.com/austinguerrero/heartbeat-robotic-cybersecurity): Kilobot swarm robots retrofitted with XIAO ESP32-C3 boards
+- [Volumetric Additive Manufacturing](https://github.com/austinguerrero/volumetric-additive-manufacturing-research): ultrasonic transducers for sound-cured (acoustic) volumetric printing
 - [Wearable EEG Concussion Scanner](https://github.com/austinguerrero/ieee-smc-wearable-eeg): IEEE SMC, Purdue
-- [FPGA Stopwatch System](https://github.com/austinguerrero/fpga-stopwatch-systemverilog): SystemVerilog, Purdue SoCET
+- [FPGA Stopwatch System](https://github.com/austinguerrero/fpga-stopwatch-systemverilog): SystemVerilog, Purdue System-on-Chip Extension Technologies (SoCET) / STARS
 
 ## ECE 221 Digital Logic Design (Valparaiso, Fall 2026)
 - [Design Project 1: Universal Gates and NOR-Only Half Adder](https://github.com/austinguerrero/ece221-dp1-universal-gates-nor-half-adder): A complete half adder built from only two-input NOR gates
@@ -19,6 +19,7 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 - [Design Project 4: Memory Units & Sequential Systems](https://github.com/austinguerrero/ece221-dp4-memory-units-sequential-systems): NAND-built D flip-flop vs. 7474 (18 ns vs. 14 ns clock-to-Q); recognizer detects BCD 5
 - [Lab 5: BCD Sequence Recognizer on the FPGA](https://github.com/austinguerrero/ece221-lab5-bcd-sequence-recognizer-fpga): Moore machine running on the DE2-115 in 10 logic elements
 - [Design Project 5: Shot Clock on the DE2-115](https://github.com/austinguerrero/ece221-dp5-shot-clock-de2-115): 30/24-second shot clock with BCD down-counters, seven-segment decoders and an alarm
+- Design Project 6: Newspaper Vending Machine Controller: Mealy FSM taking any coin mix with change breakdown, coin return and sales counter; cut from 41 flip-flops/539 gates to 23/165, 117 logic elements at 99.99 MHz
 - [Lab 6: Shot Clock Implementation on the DE2-115](https://github.com/austinguerrero/ece221-lab6-shot-clock-implementation-de2-115): Working shot clock with 30/24/20 presets, pause, manual set, two displays and a horn; 13 of 13 tests passed
 
 ## ECE 263 Linear Circuit Theory I (Valparaiso, Fall 2026)
@@ -35,7 +36,7 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 - [VaultGoblin](https://github.com/austinguerrero/VaultGoblin_Flash_Drive_Local_File_Encryptor): password-protected USB folder for macOS, Windows and Linux (Go, AES-256-GCM)
 
 ## Certifications
-STARS Semiconductor Certificate (Purdue SoCET) · Certified SolidWorks Associate (CSWA) · CAD Technical Certificate (Porter County Career Center)
+STARS (Summer Training, Awareness and Readiness for Semiconductors) Certificate, Purdue · Certified SolidWorks Associate (CSWA) · CAD Technical Certificate (Porter County Career Center)
 
 ## Tools
-OrCAD Capture · PSpice · LTspice · CircuitLab · Intel Quartus Prime · Questa · DE2-115 FPGA · MATLAB · SystemVerilog · VHDL · Python · C · Go · KiCAD · SolidWorks · Excel/VBA
+OrCAD Capture · PSpice · LTspice · CircuitLab · Intel Quartus Prime · Questa · DE2-115 FPGA · MATLAB · SystemVerilog · VHDL · Python · C · Go · ESP32-C3 · ATmega328P · KiCAD · SolidWorks · Excel/VBA
