@@ -4,7 +4,7 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 🌐 [austinguerrero.dev](https://austinguerrero.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/guerrero-austin) · 📄 [Resume (PDF)](Austin_Guerrero_Resume.pdf) · ✉️ austin.guerrero@valpo.edu
 
 ## Research
-- [Heartbeat Theory for Robotic Cybersecurity](https://github.com/austinguerrero/heartbeat-robotic-cybersecurity): Kilobot swarm robots retrofitted with XIAO ESP32-C3 boards
+- [Heartbeat Theory for Robotic Cybersecurity](https://github.com/austinguerrero/heartbeat-robotic-cybersecurity): Kilobot swarm robots retrofitted with XIAO ESP32-C3 boards, plus my own ESP32 robots with IR, Bluetooth, Wi-Fi, GPS and light sensors
 - [Volumetric Additive Manufacturing](https://github.com/austinguerrero/volumetric-additive-manufacturing-research): ultrasonic transducers for sound-cured (acoustic) volumetric printing
 - [Wearable EEG Concussion Scanner](https://github.com/austinguerrero/ieee-smc-wearable-eeg): IEEE SMC, Purdue
 - [FPGA Stopwatch System](https://github.com/austinguerrero/fpga-stopwatch-systemverilog): SystemVerilog, Purdue System-on-Chip Extension Technologies (SoCET) / STARS
@@ -39,4 +39,4 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 STARS (Summer Training, Awareness and Readiness for Semiconductors) Certificate, Purdue · Certified SolidWorks Associate (CSWA) · CAD Technical Certificate (Porter County Career Center)
 
 ## Tools
-OrCAD Capture · PSpice · LTspice · CircuitLab · Intel Quartus Prime · Questa · DE2-115 FPGA · MATLAB · SystemVerilog · VHDL · Python · C · Go · ESP32-C3 · ATmega328P · KiCAD · SolidWorks · Excel/VBA
+OrCAD Capture · PSpice · LTspice · CircuitLab · Intel Quartus Prime · Questa · DE2-115 FPGA · MATLAB · SystemVerilog · VHDL · Python · C · Go · ESP32 / ESP32-C3 · ATmega328P · KiCAD · Altium · Cadence · UVM · SolidWorks · AutoCAD · Revit · Fusion 360 · Excel/VBA
