@@ -9,6 +9,9 @@ Electrical engineering student at **Valparaiso University** (Christ Honors Colle
 - [Wearable EEG Concussion Scanner](https://github.com/austinguerrero/ieee-smc-wearable-eeg): IEEE SMC, Purdue
 - [FPGA Stopwatch System](https://github.com/austinguerrero/fpga-stopwatch-systemverilog): SystemVerilog, Purdue System-on-Chip Extension Technologies (SoCET) / STARS
 
+## Spring 2027 coursework (Valparaiso)
+ECE 264 Linear Circuit Theory II (with lab) · ECE 212 The Design Process for ECE · PHYS 142 Electricity, Magnetism & Waves · GE 311 Financial Decisions in Engineering · CC 255 Interpretation: Self, Culture, Society
+
 ## ECE 221 Digital Logic Design (Valparaiso, Fall 2026)
 - [Design Project 1: Universal Gates and NOR-Only Half Adder](https://github.com/austinguerrero/ece221-dp1-universal-gates-nor-half-adder): A complete half adder built from only two-input NOR gates
 - [Lab 2: Half-Adder Implementation](https://github.com/austinguerrero/ece221-lab2-half-adder-implementation): About 21 ns input-to-SUM propagation delay, measured at the 50% points
