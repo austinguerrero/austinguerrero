@@ -35,6 +35,7 @@ ECE 264 Linear Circuit Theory II (with lab) · ECE 212 The Design Process for EC
 - [Lab 11: RC and RL Transients in CircuitLab](https://github.com/austinguerrero/ece263-lab11-rc-rl-transients): Cursor-measured time constants within about 1% of theory
 
 ## Other projects
+- [C4 Corvette Dash, Radio and Remote-Start Electronics](https://austinguerrero.dev): four KiCad boards for my 1996 Corvette: a 6-layer, 586-part main board (remote start, alarm, lighting, radio audio/video with a Raspberry Pi 5), an ESP32-S3 gauge-cluster screen board, a double-DIN radio faceplate and a challenge-response key fob
 - [12-Band Audio Equalizer](https://github.com/austinguerrero/12-band-audio-equalizer): twelve op-amp active band-pass stages, simulated and gain-tuned in LTspice, then built and bench-tested (ECE 20007, Purdue)
 - [VaultGoblin](https://github.com/austinguerrero/VaultGoblin_Flash_Drive_Local_File_Encryptor): password-protected USB folder for macOS, Windows and Linux (Go, AES-256-GCM)
 
